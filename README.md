@@ -37,7 +37,7 @@ The percentage reached when exiting the mini-game becomes the tip percentage app
 
 ## Project Context
 
-This project was developed as an academic assignment for the Programming course of the Multiplatform Application Development (DAM) programme at Instituto Karbo.
+This project was developed as an academic assignment for the Programming course in the Cross-Platform Application Development program at CPR Plurilingüe Karbo.
 
 It was based on several programs developed earlier during the course, from which different components were reused and adapted: a calculator with a graphical user interface, a temperature converter with a menu and input validation, and a fruit-catching game featuring a basket, which eventually inspired the Easter egg.
 
@@ -73,7 +73,7 @@ El porcentaje alcanzado al salir del minijuego se convierte en el porcentaje de 
 
 ## Contexto del proyecto
 
-Este proyecto se realizó como actividad académica para la asignatura de Programación del ciclo de Desarrollo de Aplicaciones Multiplataforma del Instituto Karbo.
+Este proyecto se realizó como actividad académica para la asignatura de Programación del ciclo de Desarrollo de Aplicaciones Multiplataforma (DAM) del CPR Plurilingüe Karbo.
 
 Se partió de varios programas realizados anteriormente durante el curso, de los que se reutilizaron y adaptaron distintas partes: una calculadora con interfaz gráfica, un conversor de temperatura con menú y control de errores, y un juego de recoger frutas con una cesta, que dio lugar al Easter Egg.
 
