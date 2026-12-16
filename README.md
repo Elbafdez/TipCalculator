@@ -4,12 +4,15 @@
 > A Java-based tip calculator with a graphical user interface and a hidden mini-game Easter egg.
 
 > Calculadora de propinas con interfaz gráfica desarrollada en Java, con un Easter Egg escondido en forma de minijuego.
+---
 
-<img width="977" height="482" alt="image" src="https://github.com/user-attachments/assets/f5736b6b-a45c-4968-9bea-5e20b3147123" />
+<p align="center">
+  <img width="977" height="482" alt="image" src="https://github.com/user-attachments/assets/f5736b6b-a45c-4968-9bea-5e20b3147123" />
+</p>
 
 ---
 
-# English
+<h1 align="center">English</h1>
 
 ## About the Application
 
@@ -45,7 +48,7 @@ To run the application, open the project in **NetBeans** and execute the `Calcul
 
 ---
 
-# Español
+<h1 align="center">Español</h1>
 
 ## Sobre el programa
 
